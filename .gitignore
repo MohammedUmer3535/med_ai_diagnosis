@@ -1,0 +1,19 @@
+# Python Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Model Weights (Don't push these to GitHub)
+*.pth
+*.h5
+*.bin
+*.weights
+
+# Streamlit and Environment folders
+.streamlit/
+.venv/
+env/
+venv/
+
+# Colab / Jupyter specific
+.ipynb_checkpoints/
